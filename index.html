@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mental Grace</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <style>
+    /* --- Basic Reset --- */
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* --- Gallery Section --- */
+    .gallery-section {
+      text-align: center;
+      background-color: #fdf8f5;
+      padding: 60px 20px;
+    }
+
+    .gallery-section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #4a2c2a;
+    }
+
+    .slideshow-container {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .slides {
+      display: none;
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .fade {
+      animation: fadeEffect 1.5s ease-in-out;
+    }
+
+    @keyframes fadeEffect {
+      from {opacity: 0.4;} 
+      to {opacity: 1;}
+    }
+
+    /* --- Dots/Indicators --- */
+    .dot-container {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .dot {
+      height: 12px;
+      width: 12px;
+      margin: 0 4px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+
+    .active {
+      background-color: #4a2c2a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo-area">
+        <img src="logo.png" alt="The Mental Grace Logo" class="logo" />
+        <h1>The Mental Grace</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#founder">Founder</a></li>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact-form">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text fade-in">
+      <h2>Grace over guilt </h2>
+      <p>At <b>The Mental Grace</b>, grace gets to be louder than guilt.</p>
+      <a href="#contact-form" class="btn">Book a Session</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="fade-in">
+    <h2>About The Mental Grace</h2>
+    <p>
+      It started with a single sentence said in a session:<br>
+      <em>“I’m tired of journaling. I just want to be held.”</em>
+    </p>
+
+    <p>
+      That’s when Bithika knew — we don’t need more goals.<br>
+      We need grace.
+    </p>
+
+    <p>
+      After years of practicing psychology in hospitals, private clinics, and digital spaces, 
+      she noticed how many mental health tools felt like more work than support.
+    </p>
+
+    <p>
+      And so she created a space where psychology meets grace and comfort.<br>
+      Where tools are gentle, and growth is kind.
+    </p>
+
+    <p>
+      That space became <strong>The Mental Grace.</strong>
+    </p>
+  </section>
+
+  <!-- About Founder -->
+  <section id="founder" class="fade-in founder-section">
+    <div class="founder-content">
+      <img src="founder.jpg" alt="Founder" class="founder-photo" />
+      <div class="founder-text">
+        <h2>About the Founder</h2>
+        <p>
+          Founder <strong>Bithika Goyal</strong>, experienced psychologist currently working in 
+          Indraprastha Apollo Hospital Delhi under the supervision of a clinical psychologist 
+          with 2+ years of experience. Internationally certified Emotion Focused Therapy (EFT) 
+          practitioner specialised in anxiety, stress, and anger management. 
+          Trauma-informed and holds an <strong>MSc in Clinical Psychology</strong> qualification.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission" class="fade-in">
+    <h2>Our Mission</h2>
+    <p>
+      The Mental Grace offers reflective tools, therapeutic support, and emotional rituals for individuals tired of hustle-based healing.
+    </p>
+    <p>
+      Through our digital resources, creative therapy-inspired content, and community space, we help people become their own therapist - with softness, not shame.
+    </p>
+    <p>
+      By joining the grace community learn how to become ur own therapist!
+    </p>
+  </section>
+
+  <!-- Gallery Carousel -->
+<section id="gallery" class="fade-in">
+  <h2>Gallery</h2>
+
+  <div class="gallery-carousel" aria-roledescription="carousel">
+    <div class="gallery-viewport">
+      <div class="gallery-slide active">
+        <img src="gallery1.jpg" alt="Gallery Image 1">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery2.jpg" alt="Gallery Image 2">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery3.jpg" alt="Gallery Image 3">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery4.jpg" alt="Gallery Image 4">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery5.jpg" alt="Gallery Image 5">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery6.jpg" alt="Gallery Image 6">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery7.jpg" alt="Gallery Image 7">
+      </div>
+      <div class="gallery-slide">
+        <img src="gallery8.jpg" alt="Gallery Image 8">
+      </div>
+    </div>
+
+    <div class="gallery-dots" role="tablist" aria-label="Gallery slides">
+      <!-- JS will populate/activate dots -->
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Form (Above Contact Info) -->
+  <section id="contact-form" class="fade-in contact-form-section">
+    <h2>Contact Form</h2>
+    <form action="https://formspree.io/f/mwpwnlyz" method="POST">
+      <input type="text" name="name" placeholder="Enter your name" required />
+      <input type="email" name="email" placeholder="Enter your email" required />
+      <input type="text" name="subject" placeholder="Enter your subject" required />
+      <textarea name="message" rows="5" placeholder="Enter your message" required></textarea>
+      <button type="submit" class="btn submit-btn">Submit</button>
+    </form>
+  </section>
+
+  <!-- Contact Info -->
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> <a href="mailto:thementalgrace@gmail.com">thementalgrace@gmail.com</a></p>
+    <p><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/919810369195" target="_blank">+91 9810369195</a></p>
+    <a href="https://wa.me/919810369195" target="_blank" class="btn-outline">Book via WhatsApp</a>
+
+    <div class="social">
+      <h3>Follow Us</h3>
+      <a href="https://www.instagram.com/thementalgrace/" target="_blank" class="insta-link">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/instagram.svg" alt="Instagram" class="insta-icon" />
+        @thementalgrace
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Mental Grace. All rights reserved.</p>
+  </footer>
+
+  <!-- Slideshow Script -->
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.getElementsByClassName("slides");
+      let dots = document.getElementsByClassName("dot");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}    
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex-1].style.display = "block";  
+      dots[slideIndex-1].className += " active";
+      setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+  </script>
+
+</body>
+</html>

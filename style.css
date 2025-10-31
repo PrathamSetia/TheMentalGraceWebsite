@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F9E0D9;
+  color: #4A2E2E;
+  line-height: 1.7;
+}
+
+/* Header */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #4A2E2E;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #EC7063;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #FADBD8, #F9E0D9);
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-text {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+
+.hero-text h2 {
+  font-size: 2.4rem;
+  color: #EC7063;
+}
+
+.hero-text p {
+  margin: 15px 0 25px;
+  color: #6E4E4E;
+}
+
+.btn, .btn-outline {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn {
+  background: #EC7063;
+  color: white;
+}
+
+.btn:hover {
+  background: #E59866;
+}
+
+.btn-outline {
+  border: 2px solid #EC7063;
+  color: #EC7063;
+  margin-top: 10px;
+}
+
+.btn-outline:hover {
+  background: #EC7063;
+  color: #fff;
+}
+
+/* General Section */
+section {
+  padding: 70px 10%;
+  text-align: center;
+  background: #fff;
+  margin: 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+section:nth-of-type(even) {
+  background: #FADBD8;
+}
+
+section h2 {
+  color: #EC7063;
+  margin-bottom: 20px;
+}
+
+/* Founder Section */
+.founder-section {
+  background: #fff;
+}
+
+.founder-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.founder-photo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #F5B7B1;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.founder-text {
+  max-width: 500px;
+  text-align: left;
+}
+
+.founder-text h2 {
+  color: #EC7063;
+  margin-bottom: 10px;
+}
+
+.founder-text p {
+  color: #4A2E2E;
+  line-height: 1.6;
+}
+
+/* Gallery Section */
+.gallery {
+  position: relative;
+  max-width: 320px;   /* reduce width to make it portrait-like */
+  margin: 60px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  background: #fff;
+}
+
+/* Each slide container */
+.gallery-slide {
+  display: none;
+  text-align: center;
+}
+
+.gallery-slide.active {
+  display: block;
+}
+
+/* Images */
+.gallery-slide img {
+  width: 100%;
+  height: 450px;       /* fixed height for portrait look */
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Slide caption (optional) */
+.gallery-caption {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  font-size: 0.95rem;
+  color: #4A2E2E;
+  font-weight: 500;
+}
+
+/* Dots */
+.gallery-dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.gallery-dots span {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.gallery-dots .active {
+  background-color: #4A2E2E;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery {
+    max-width: 260px;
+  }
+
+  .gallery-slide img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    max-width: 220px;
+  }
+
+  .gallery-slide img {
+    height: 300px;
+  }
+}
+
+
+
+/* Contact Form */
+.contact-form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+  padding: 14px;
+  border: 1.5px solid #d8c3b0;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+  color: #4A2E2E;
+  transition: border 0.3s ease;
+}
+
+.contact-form-section input:focus,
+.contact-form-section textarea:focus {
+  border-color: #EC7063;
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #EC7063;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 12px;
+  padding: 14px;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #E59866;
+}
+
+/* Social */
+.social {
+  margin-top: 30px;
+}
+
+.insta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #E59866;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.insta-link:hover {
+  color: #EC7063;
+}
+
+.insta-icon {
+  width: 20px;
+  height: 20px;
+  filter: invert(45%) sepia(70%) saturate(350%) hue-rotate(330deg);
+}
+
+/* Footer */
+footer {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  color: #7A5E5E;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
+
+/* Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text h2 {
+    font-size: 1.8rem;
+  }
+  .founder-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .founder-text {
+    text-align: center;
+  }
+  section {
+    padding: 50px 6%;
+  }
+  .slides {
+    width: 95%;
+    height: 220px;
+  }
+}
+/* ===== Gallery carousel (fixed portrait size, smooth crossfade) ===== */
+.gallery-carousel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px auto;
+}
+
+/* fixed viewport (portrait feel) */
+.gallery-viewport {
+  position: relative;
+  width: 320px;        /* change this to increase/decrease width */
+  height: 450px;       /* change this to increase/decrease height */
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+  background: #f5efe9;
+}
+
+/* each slide sits on top of each other; opacity transition toggles visibility */
+.gallery-slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  pointer-events: none; /* ensure only active slide responds if needed */
+}
+
+.gallery-slide.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* image fully cover the viewport, portrait crop */
+.gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* caption (optional) — if you want a caption area, style here */
+/* .gallery-caption { ... } */
+
+/* dots */
+.gallery-dots {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.gallery-dots button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 0;
+  background: #d8c3b0;
+  cursor: pointer;
+  transition: transform .18s ease, background .18s ease;
+  padding: 0;
+}
+
+.gallery-dots button[aria-current="true"] {
+  background: #4A2E2E; /* active dot color */
+  transform: scale(1.05);
+}
+
+/* small screens: reduce size */
+@media (max-width: 992px) {
+  .gallery-viewport { width: 280px; height: 400px; }
+}
+
+@media (max-width: 768px) {
+  .gallery-viewport { width: 240px; height: 350px; }
+}
+
+@media (max-width: 480px) {
+  .gallery-viewport { width: 200px; height: 300px; }
+}
